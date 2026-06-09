@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-06-08T17:28:01.050Z",
+  "baseUrl": "http://127.0.0.1:1420",
+  "viewport": {
+    "width": 1320,
+    "height": 860
+  },
+  "repo": "/Users/zay/Desktop/Dev Projects/LLM projects/Book_Studio",
+  "skillRoot": "/Users/zay/.cursor/skills/local-app-explore",
+  "flows": [
+    "dashboard",
+    "create-modal",
+    "today",
+    "settings"
+  ],
+  "captures": [
+    {
+      "file": "dashboard.png",
+      "flow": "dashboard"
+    },
+    {
+      "file": "create-book-modal.png",
+      "flow": "create-modal"
+    },
+    {
+      "file": "today.png",
+      "flow": "today"
+    },
+    {
+      "file": "settings.png",
+      "flow": "settings"
+    }
+  ],
+  "skipped": [],
+  "errors": [],
+  "note": "Tauri invoke() does not work in Playwright browser context; book/chapter/writing flows need native webview or mock."
+}
